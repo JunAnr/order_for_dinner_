@@ -1,0 +1,10 @@
+release/items.o
+release/main.o
+release/ordler.o
+release/pay_for.o
+release/start.o
+release/qrc_images.o
+release/moc_items.o
+release/moc_ordler.o
+release/moc_pay_for.o
+release/moc_start.o

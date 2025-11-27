@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>SQL</class>
+ <widget class="QMainWindow" name="SQL">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1024</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QMainWindow{background-image: url(:/image/image3.png);}</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QGridLayout" name="gridLayout_2">
+    <item row="1" column="0">
+     <widget class="QWidget" name="Widget_TOP" native="true">
+      <property name="styleSheet">
+       <string notr="true"/>
+      </property>
+      <widget class="QWidget" name="older_w" native="true">
+       <property name="geometry">
+        <rect>
+         <x>40</x>
+         <y>60</y>
+         <width>940</width>
+         <height>500</height>
+        </rect>
+       </property>
+       <widget class="QPushButton" name="older_list">
+        <property name="geometry">
+         <rect>
+          <x>460</x>
+          <y>10</y>
+          <width>150</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 20pt &quot;Agency FB&quot;;
+background-color: rgba(247, 200, 135,100);</string>
+        </property>
+        <property name="text">
+         <string>订单列表</string>
+        </property>
+        <property name="icon">
+         <iconset resource="IMAGE.qrc">
+          <normaloff>:/image/imege34.png</normaloff>:/image/imege34.png</iconset>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="unship_older">
+        <property name="geometry">
+         <rect>
+          <x>610</x>
+          <y>10</y>
+          <width>150</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 20pt &quot;Agency FB&quot;;
+background-color: rgba(247, 200, 135,120);</string>
+        </property>
+        <property name="text">
+         <string>待配送单</string>
+        </property>
+        <property name="icon">
+         <iconset resource="IMAGE.qrc">
+          <normaloff>:/image/imege34.png</normaloff>:/image/imege34.png</iconset>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="older_find">
+        <property name="geometry">
+         <rect>
+          <x>760</x>
+          <y>10</y>
+          <width>150</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 20pt &quot;Agency FB&quot;;
+background-color: rgba(247, 200, 135,140);</string>
+        </property>
+        <property name="text">
+         <string>订单查询</string>
+        </property>
+        <property name="icon">
+         <iconset resource="IMAGE.qrc">
+          <normaloff>:/image/imege31.png</normaloff>:/image/imege31.png</iconset>
+        </property>
+       </widget>
+       <widget class="QTableView" name="tableView_older">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>70</y>
+          <width>891</width>
+          <height>401</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="upgrade_btn">
+        <property name="geometry">
+         <rect>
+          <x>310</x>
+          <y>10</y>
+          <width>150</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 20pt &quot;Agency FB&quot;;
+background-color: rgba(247, 200, 135,150);</string>
+        </property>
+        <property name="text">
+         <string>刷新订单</string>
+        </property>
+        <property name="icon">
+         <iconset resource="IMAGE.qrc">
+          <normaloff>:/image/imege34.png</normaloff>:/image/imege34.png</iconset>
+        </property>
+       </widget>
+      </widget>
+      <widget class="QLabel" name="label_time">
+       <property name="geometry">
+        <rect>
+         <x>720</x>
+         <y>10</y>
+         <width>141</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">font: 16pt &quot;Agency FB&quot;;
+background-color: rgb(255, 255, 255,0);</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+      <widget class="QLabel" name="label_Weather">
+       <property name="geometry">
+        <rect>
+         <x>890</x>
+         <y>10</y>
+         <width>81</width>
+         <height>41</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: rgb(255, 255, 255,0);
+font: 16pt &quot;Agency FB&quot;;</string>
+       </property>
+       <property name="text">
+        <string/>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignCenter</set>
+       </property>
+      </widget>
+      <widget class="QWidget" name="layoutWidget">
+       <property name="geometry">
+        <rect>
+         <x>40</x>
+         <y>-10</y>
+         <width>296</width>
+         <height>88</height>
+        </rect>
+       </property>
+       <layout class="QGridLayout" name="gridLayout">
+        <item row="0" column="1">
+         <widget class="QPushButton" name="menu_manege">
+          <property name="styleSheet">
+           <string notr="true">font: 20pt &quot;Agency FB&quot;;
+background-color: rgba(247, 200, 135,140);</string>
+          </property>
+          <property name="text">
+           <string>菜单管理</string>
+          </property>
+          <property name="icon">
+           <iconset resource="IMAGE.qrc">
+            <normaloff>:/image/imge36.png</normaloff>:/image/imge36.png</iconset>
+          </property>
+         </widget>
+        </item>
+        <item row="0" column="0">
+         <widget class="QPushButton" name="older_manege">
+          <property name="styleSheet">
+           <string notr="true">font: 20pt &quot;Agency FB&quot;;
+background-color: rgba(247, 200, 135,120);</string>
+          </property>
+          <property name="text">
+           <string>订单管理</string>
+          </property>
+          <property name="icon">
+           <iconset resource="IMAGE.qrc">
+            <normaloff>:/image/imege34.png</normaloff>:/image/imege34.png</iconset>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="mune_w" native="true">
+       <property name="geometry">
+        <rect>
+         <x>40</x>
+         <y>60</y>
+         <width>940</width>
+         <height>500</height>
+        </rect>
+       </property>
+       <property name="styleSheet">
+        <string notr="true"/>
+       </property>
+       <widget class="QPushButton" name="Add_kind">
+        <property name="geometry">
+         <rect>
+          <x>320</x>
+          <y>10</y>
+          <width>151</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 20pt &quot;Agency FB&quot;;
+background-color: rgba(247, 200, 135,40);</string>
+        </property>
+        <property name="text">
+         <string>添加菜品</string>
+        </property>
+        <property name="icon">
+         <iconset resource="IMAGE.qrc">
+          <normaloff>:/image/imege37.png</normaloff>:/image/imege37.png</iconset>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="delete_kind">
+        <property name="geometry">
+         <rect>
+          <x>470</x>
+          <y>10</y>
+          <width>151</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 20pt &quot;Agency FB&quot;;
+background-color: rgba(247, 200, 135,60);</string>
+        </property>
+        <property name="text">
+         <string>删除菜品</string>
+        </property>
+        <property name="icon">
+         <iconset resource="IMAGE.qrc">
+          <normaloff>:/image/imege39.png</normaloff>:/image/imege39.png</iconset>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="find_kind">
+        <property name="geometry">
+         <rect>
+          <x>620</x>
+          <y>10</y>
+          <width>151</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 20pt &quot;Agency FB&quot;;
+background-color: rgba(247, 200, 135,80);</string>
+        </property>
+        <property name="text">
+         <string>查找菜品</string>
+        </property>
+        <property name="icon">
+         <iconset resource="IMAGE.qrc">
+          <normaloff>:/image/imege31.png</normaloff>:/image/imege31.png</iconset>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="show_kind">
+        <property name="geometry">
+         <rect>
+          <x>770</x>
+          <y>10</y>
+          <width>151</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">font: 20pt &quot;Agency FB&quot;;
+background-color: rgba(247, 200, 135,100);</string>
+        </property>
+        <property name="text">
+         <string>显示菜单</string>
+        </property>
+        <property name="icon">
+         <iconset resource="IMAGE.qrc">
+          <normaloff>:/image/image30.png</normaloff>:/image/image30.png</iconset>
+        </property>
+       </widget>
+       <widget class="QTableView" name="tableView_kind">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>71</y>
+          <width>891</width>
+          <height>400</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true"/>
+        </property>
+       </widget>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources>
+  <include location="IMAGE.qrc"/>
+ </resources>
+ <connections/>
+</ui>

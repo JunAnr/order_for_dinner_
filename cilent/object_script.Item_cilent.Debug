@@ -1,0 +1,10 @@
+debug/items.o
+debug/main.o
+debug/ordler.o
+debug/pay_for.o
+debug/start.o
+debug/qrc_images.o
+debug/moc_items.o
+debug/moc_ordler.o
+debug/moc_pay_for.o
+debug/moc_start.o

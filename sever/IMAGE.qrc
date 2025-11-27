@@ -1,0 +1,21 @@
+<RCC>
+    <qresource prefix="/">
+        <file>../../../image/image2.png</file>
+        <file>../../../image/image3.png</file>
+        <file>../../../image/image16.png</file>
+        <file>../../../image/image19.png</file>
+        <file>../../../image/image20.png</file>
+        <file>../../../image/image25.png</file>
+        <file>../../../image/image29.png</file>
+        <file>../../../image/image30.png</file>
+        <file>../../../image/imege31.png</file>
+        <file>../../../image/imege34.png</file>
+        <file>../../../image/imege37.png</file>
+        <file>../../../image/imege39.png</file>
+        <file>../../../image/imge33.png</file>
+        <file>../../../image/imge36.png</file>
+        <file>../../../image/image26.png</file>
+        <file>../../../image/imge124.png</file>
+        <file>../../../image/image666.png</file>
+    </qresource>
+</RCC>

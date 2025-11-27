@@ -1,0 +1,29 @@
+<RCC>
+    <qresource prefix="/">
+        <file>../../../image/image4.png</file>
+        <file>../../../image/image5.png</file>
+        <file>../../../image/sc.png</file>
+        <file>../../../image/image6.png</file>
+        <file>../../../image/image7.png</file>
+        <file>../../../image/image8.png</file>
+        <file>../../../image/image9.png</file>
+        <file>../../../image/image10.png</file>
+        <file>../../../image/image11.png</file>
+        <file>../../../image/image12.png</file>
+        <file>../../../image/image13.png</file>
+        <file>../../../image/image15.png</file>
+        <file>../../../image/image16.png</file>
+        <file>../../../image/image17.png</file>
+        <file>../../../image/image19.png</file>
+        <file>../../../image/image20.png</file>
+        <file>../../../image/image22.png</file>
+        <file>../../../image/image27.png</file>
+        <file>../../../image/image26.png</file>
+        <file>../../../image/image00.png</file>
+        <file>../../../image/image23.png</file>
+        <file>../../../image/imed.png</file>
+        <file>../../../image/dk.png</file>
+        <file>../../../image/gx.png</file>
+        <file>image/IMG_5967.JPG</file>
+    </qresource>
+</RCC>
